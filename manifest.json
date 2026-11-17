@@ -4,7 +4,7 @@
   "description": "Stable Diffusion / Automatic1111 形式の PNG メタデータ（プロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
   "descriptionKey": "aiMetaA1111.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "minAppVersion": "0.1.0",
   "type": "plugin",
   "permissions": ["media:read", "media:write", "metadata:write"],
