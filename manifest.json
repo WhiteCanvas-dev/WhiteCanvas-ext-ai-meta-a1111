@@ -1,10 +1,10 @@
 {
   "id": "ai-meta-a1111",
   "name": "AI Meta — Stable Diffusion / A1111",
-  "description": "Stable Diffusion / Automatic1111 形式の PNG メタデータ（プロンプト・モデル・生成パラメータ）を抽出し、FTS5 検索に登録します。",
+  "description": "Stable Diffusion（A1111）で作った画像から、プロンプト・モデル・生成の設定を読み取ります。右パネルに出て、検索もできます。",
   "descriptionKey": "aiMetaA1111.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "minAppVersion": "0.1.0",
   "type": "plugin",
   "permissions": ["media:read", "media:write", "metadata:write"],
